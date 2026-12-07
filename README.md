@@ -34,50 +34,26 @@ I'm a developer who enjoys turning ideas into reliable, polished products. I car
 
 ## Featured projects
 
-> A visual project carousel — use the links or scroll across the row to explore each build.
+<p align="center">
+  <img src="./featured-projects.gif" alt="Rotating screenshots of Imagis, Codemon, Gosip, and NexaMart" width="944" />
+</p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Ali-Abbasi-Swdev/Imagis">
-        <img src="https://raw.githubusercontent.com/Ali-Abbasi-Swdev/Imagis/main/public/Imagis_Preview_Image.png" alt="Imagis preview" width="100%" />
-      </a>
-      <h3><a href="https://github.com/Ali-Abbasi-Swdev/Imagis">🎨 Imagis</a></h3>
-      <p>AI image restyling studio for transforming portraits and scenes into curated visual styles.</p>
-      <sub>Next.js · TypeScript · OpenAI · PostgreSQL</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Ali-Abbasi-Swdev/Codemon">
-        <img src="https://raw.githubusercontent.com/Ali-Abbasi-Swdev/Codemon/main/public/Codemon_Preview_Image.png" alt="Codemon preview" width="100%" />
-      </a>
-      <h3><a href="https://github.com/Ali-Abbasi-Swdev/Codemon">💻 Codemon</a></h3>
-      <p>Online IDE and snippet-sharing platform for writing, running, and sharing code.</p>
-      <sub>Next.js · TypeScript · Convex · Clerk</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Ali-Abbasi-Swdev/Gosip">
-        <img src="https://raw.githubusercontent.com/Ali-Abbasi-Swdev/Gosip/master/frontend/public/Gosip_Preview_Image.png" alt="Gosip preview" width="100%" />
-      </a>
-      <h3><a href="https://github.com/Ali-Abbasi-Swdev/Gosip">💬 Gosip</a></h3>
-      <p>Real-time messaging app designed for seamless conversations and a polished chat experience.</p>
-      <sub>React · Vite · Node.js · Socket-based real-time features</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Ali-Abbasi-Swdev/NexaMart">
-        <img src="https://raw.githubusercontent.com/Ali-Abbasi-Swdev/NexaMart/main/frontend/public/HexaMart_Preview_Image.png" alt="NexaMart preview" width="100%" />
-      </a>
-      <h3><a href="https://github.com/Ali-Abbasi-Swdev/NexaMart">🛒 NexaMart</a></h3>
-      <p>Full-stack commerce platform for storefront operations, support, and product management.</p>
-      <sub>React · Express · PostgreSQL · Stream</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Ali-Abbasi-Swdev/Imagis">Imagis</a> ·
+  <a href="https://github.com/Ali-Abbasi-Swdev/Codemon">Codemon</a> ·
+  <a href="https://github.com/Ali-Abbasi-Swdev/Gosip">Gosip</a> ·
+  <a href="https://github.com/Ali-Abbasi-Swdev/NexaMart">NexaMart</a>
+</p>
 
 <p align="center">
   <a href="https://github.com/Ali-Abbasi-Swdev?tab=repositories"><strong>View all repositories →</strong></a>
 </p>
+
+## Academic projects
+
+- **[SME Loan Default Prediction](https://github.com/Ali-Abbasi-Swdev/cye-2026-sme-default-prediction-model)** — Capital Youth Expo 2026 AI Challenge. A Python and scikit-learn model that achieved **0.835 macro F1** on a holdout of 1,600 applications.
+- **[Pacman AI](https://github.com/Ali-Abbasi-Swdev/Pacman-AI-Midterm-Project)** — A Python and Tkinter project that compares five search algorithms in a weighted maze, tracking route length, movement cost, and nodes explored.
+- **[Chess Bot](https://github.com/Ali-Abbasi-Swdev/Chess-Bot-MinMax-Algorithm)** — A chess AI project that uses minimax to evaluate possible moves and opponent responses.
 
 ## GitHub activity
 
