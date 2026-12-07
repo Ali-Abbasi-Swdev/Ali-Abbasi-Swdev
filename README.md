@@ -1,100 +1,46 @@
-<div align="center">
+# Ali Abbasi
 
-# Hey, I'm Ali Abbasi 👋
+**Software engineering student · Full-stack development · Applied AI**
 
-### Full-stack developer building polished products with thoughtful UX
+I build web apps that bring together interface design, APIs, and databases. My projects range from an AI image studio with a personal generation history to a storefront with checkout, order tracking, and real-time customer support. I also use Python to explore model evaluation and search algorithms.
 
-<a href="https://github.com/Ali-Abbasi-Swdev?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore%20my%20work-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore my work" />
-</a>
-<a href="https://github.com/Ali-Abbasi-Swdev?tab=followers">
-  <img src="https://img.shields.io/github/followers/Ali-Abbasi-Swdev?style=for-the-badge&color=7c3aed&labelColor=111827" alt="GitHub followers" />
-</a>
-
-</div>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&size=24&duration=2800&pause=900&color=7C3AED&center=true&vCenter=true&width=700&lines=Full-Stack+Web+Developer;Building+useful+digital+experiences;Always+learning%2C+always+shipping" alt="Typing introduction" />
-</p>
-
-## About me
-
-I'm a developer who enjoys turning ideas into reliable, polished products. I care about clean interfaces, maintainable architecture, and the small details that make software feel great to use.
-
-- 🚀 Building full-stack applications from idea to deployment
-- 🎨 Focused on clean UI, accessible UX, and design systems
-- 🤖 Exploring AI-powered products and creative tooling
-- ⚡ Interested in real-time systems, scalable APIs, and developer tools
-
-## Tech I work with
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,react,nextjs,nodejs,express,html,css,tailwind,mongodb,postgresql,git,github&perline=13" alt="JavaScript, TypeScript, React, Next.js, Node.js, Express, HTML, CSS, Tailwind, MongoDB, PostgreSQL, Git, and GitHub" />
-</p>
+[Explore my repositories](https://github.com/Ali-Abbasi-Swdev?tab=repositories) · [Email me](mailto:ali.abbasi.swdev@gmail.com)
 
 ## Featured projects
-
-> A visual project carousel — use the links or scroll across the row to explore each build.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Ali-Abbasi-Swdev/Imagis">
-        <img src="https://raw.githubusercontent.com/Ali-Abbasi-Swdev/Imagis/main/public/Imagis_Preview_Image.png" alt="Imagis preview" width="100%" />
+        <img src="https://raw.githubusercontent.com/Ali-Abbasi-Swdev/Imagis/main/public/Imagis_Preview_Image.png" alt="Imagis AI image restyling studio preview" width="100%" />
       </a>
-      <h3><a href="https://github.com/Ali-Abbasi-Swdev/Imagis">🎨 Imagis</a></h3>
-      <p>AI image restyling studio for transforming portraits and scenes into curated visual styles.</p>
-      <sub>Next.js · TypeScript · OpenAI · PostgreSQL</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Ali-Abbasi-Swdev/Codemon">
-        <img src="https://raw.githubusercontent.com/Ali-Abbasi-Swdev/Codemon/main/public/Codemon_Preview_Image.png" alt="Codemon preview" width="100%" />
-      </a>
-      <h3><a href="https://github.com/Ali-Abbasi-Swdev/Codemon">💻 Codemon</a></h3>
-      <p>Online IDE and snippet-sharing platform for writing, running, and sharing code.</p>
-      <sub>Next.js · TypeScript · Convex · Clerk</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Ali-Abbasi-Swdev/Gosip">
-        <img src="https://raw.githubusercontent.com/Ali-Abbasi-Swdev/Gosip/master/frontend/public/Gosip_Preview_Image.png" alt="Gosip preview" width="100%" />
-      </a>
-      <h3><a href="https://github.com/Ali-Abbasi-Swdev/Gosip">💬 Gosip</a></h3>
-      <p>Real-time messaging app designed for seamless conversations and a polished chat experience.</p>
-      <sub>React · Vite · Node.js · Socket-based real-time features</sub>
+      <h3><a href="https://github.com/Ali-Abbasi-Swdev/Imagis">Imagis</a></h3>
+      <p>Upload a photo, apply a visual style with OpenAI, and revisit past generations in a personal history.</p>
+      <p><sub>Next.js · TypeScript · PostgreSQL · OpenAI</sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Ali-Abbasi-Swdev/NexaMart">
-        <img src="https://raw.githubusercontent.com/Ali-Abbasi-Swdev/NexaMart/main/frontend/public/HexaMart_Preview_Image.png" alt="NexaMart preview" width="100%" />
+        <img src="https://raw.githubusercontent.com/Ali-Abbasi-Swdev/NexaMart/main/frontend/public/HexaMart_Preview_Image.png" alt="NexaMart online storefront preview" width="100%" />
       </a>
-      <h3><a href="https://github.com/Ali-Abbasi-Swdev/NexaMart">🛒 NexaMart</a></h3>
-      <p>Full-stack commerce platform for storefront operations, support, and product management.</p>
-      <sub>React · Express · PostgreSQL · Stream</sub>
+      <h3><a href="https://github.com/Ali-Abbasi-Swdev/NexaMart">NexaMart</a></h3>
+      <p>An online storefront with checkout, order tracking, an admin catalog, and live chat and video support.</p>
+      <p><sub>React · Express · PostgreSQL · Stream</sub></p>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/Ali-Abbasi-Swdev?tab=repositories"><strong>View all repositories →</strong></a>
-</p>
+| Project | What it does |
+| --- | --- |
+| [Codemon](https://github.com/Ali-Abbasi-Swdev/Codemon) | Browser-based IDE that runs code in 10 languages and lets users share snippets. |
+| [Gosip](https://github.com/Ali-Abbasi-Swdev/Gosip) | Real-time messaging app with authentication and conversation management. |
 
-## GitHub activity
+## Applied AI and algorithms
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ali-Abbasi-Swdev&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=7c3aed&icon_color=7c3aed" alt="Ali's GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ali-Abbasi-Swdev&layout=compact&hide_border=true&theme=transparent&title_color=7c3aed" alt="Top languages" />
-</p>
+- **[SME Loan Default Prediction](https://github.com/Ali-Abbasi-Swdev/cye-2026-sme-default-prediction-model)** · Built for the Capital Youth Expo 2026 AI Challenge. An ensemble of two regularized logistic regression models achieved **0.835 macro F1** on a stratified holdout of 1,600 applications.
+- **[Pacman AI](https://github.com/Ali-Abbasi-Swdev/Pacman-AI-Midterm-Project)** · A Python desktop demo that visualizes five search algorithms in the same weighted maze. Compare each route by length, movement cost, and nodes explored.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ali-Abbasi-Swdev&hide_border=true&theme=transparent&ring=7c3aed&fire=f97316&currStreakLabel=7c3aed" alt="GitHub contribution streak" />
-</p>
+## Tech stack
 
-## Let's connect
-
-<p>
-  <a href="https://github.com/Ali-Abbasi-Swdev"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:ali.abbasi.swdev@gmail.com"><img src="https://img.shields.io/badge/Email-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-<p align="center">Thanks for stopping by — ⭐ a project if you find it useful!</p>
+- **Languages** · TypeScript, JavaScript, Python
+- **Web** · React, Next.js, Tailwind CSS, Node.js, Express
+- **Data and ML** · PostgreSQL, MongoDB, Convex, pandas, scikit-learn
